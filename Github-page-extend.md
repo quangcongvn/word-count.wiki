@@ -1,4 +1,3 @@
-# Github page extend
 ## Init project source code
 1. Create repository and folder **/docs**.
 2. Enable Page by go to **Settings** > **GitHub Pages** section
