@@ -1,3 +1,6 @@
 View word definition.<br>
 On word definition, select any work and view.<br>
 Repeat process for generate habbit: **use English dictionary** and **natural reflex with English**.
+# Rules
+1. Imaging things, action of word.
+2. Never translate to Vietnamese.
