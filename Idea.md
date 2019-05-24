@@ -4,3 +4,5 @@ Repeat process for generate habbit: **use English dictionary** and **natural ref
 # Rules
 1. Imaging things, action of word.
 2. Never translate to Vietnamese.
+# Click on definition
+Action "click to word on definition" make us learn about "word related" with main word.
