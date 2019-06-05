@@ -8,5 +8,6 @@ Repeat process for generate habbit: **use English dictionary** and **natural ref
 Action "click to word on definition" make us learn about "word related" with main word.
 # Make game type Idle Click
 * Achievement word
+
 Question:
 [Game or Utility?](https://github.com/quangconglampart/word-count/issues/9)
