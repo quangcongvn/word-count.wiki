@@ -1,4 +1,4 @@
-## Reference: [Idea](/quangconglampart/word-count/wiki/Idea)
+## >: [Idea](/quangconglampart/word-count/wiki/Idea)
 
 1. Learning English vocabulary.
 2. Statistics for tracking effective.
