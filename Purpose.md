@@ -14,6 +14,9 @@ OR extend<br>
     * [better] Listening and speaking.
 * How to learning [English vocabulary] effective?
     * [My idea](/quangconglampart/word-count/wiki/Idea)
+* This project born for implement this idea (above), then it have 2 choices:
+    1. Make it real. (web app or game)
+    2. Stop it. (use this technique for learning)
 # Campare
 Field | Web App| Game
 ------------ | ------------- | -------------
