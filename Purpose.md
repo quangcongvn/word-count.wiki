@@ -1,6 +1,6 @@
 ## Reference: [Idea](/quangconglampart/word-count/wiki/Idea)
 
-1. Learning vocabulary.
+1. Learning English vocabulary.
 2. Statistics for tracking effective.
 3. Adjust frequency learning for all words.
 4. Make a [web] application
