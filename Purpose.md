@@ -1,3 +1,5 @@
+Reference: [Idea](/quangconglampart/word-count/wiki/Idea)
+
 1. Learning vocabulary
 2. Statistics for effective
 
