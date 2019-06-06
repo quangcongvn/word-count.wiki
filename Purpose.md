@@ -9,7 +9,6 @@ OR extend
 
 4. Make a game
 # Campare
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+Field | Web App| Game
+------------ | ------------- | -------------
+Content from cell 1 | Content from cell 2 | z
