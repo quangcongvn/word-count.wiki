@@ -3,7 +3,8 @@
 1. Learning vocabulary.
 2. Statistics for tracking effective.
 3. Adjust frequency learning for all words.
+4. Make a [web] application
 
-extend
+OR extend
 
-4. make a game
+4. Make a game
