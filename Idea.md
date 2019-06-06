@@ -1,4 +1,4 @@
-## Reference: [Purpose](/quangconglampart/word-count/wiki/Purpose)
+## > [Purpose](/quangconglampart/word-count/wiki/Purpose)
 
 View word definition.<br>
 On word definition, select any work and view.<br>
