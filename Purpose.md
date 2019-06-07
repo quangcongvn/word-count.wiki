@@ -18,12 +18,10 @@ OR extend<br>
 * How to learning [English vocabulary] effective?
     * [My idea](/quangconglampart/word-count/wiki/Idea)
 * Utility support: web app or mobile game for help learning simple and effective.
-    * Help me only.
-    * Help others, so far become production.
-
-Utility **spend time** for development [part of price].<br>
-It will help me improve software development skill.<br>
-Is it necessary [for develop a application here] ?
+    * Help: **Help me only** or **Help others, so far become production**.
+    * Utility **spend time** for development [part of price].<br>
+      It will help me improve software development skill.<br>
+      Is it necessary [for develop a application here] ?
 # Campare
 Field | Web App| Game
 ------------ | ------------- | -------------
