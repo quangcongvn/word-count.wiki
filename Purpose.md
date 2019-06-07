@@ -19,7 +19,7 @@ OR extend<br>
     * [My idea](/quangconglampart/word-count/wiki/Idea)
 * Utility support: web app or mobile game for help learning simple and effective.
     * Help me only.
-    * Help others, so far become production.
+    * Help others, so far become production.<br>
 Utility *spend time* for development [part of price].
 It will help me improve software development skill.
 Is it necessary [for develop a application here] ?
