@@ -26,7 +26,7 @@ OR extend<br>
 
 Thing | Purpose | Price | Benefit | Extend
 ------------ | ------------ | ------------- | ------------- | -------------
-application | | Time x1 | learning better
+application | | | learning better
 -> | help me | Time x1 | learning better | None
 -> | help others | Time x5 | more value [, money]<br>by help other learning better | mobile app business<br>(develop, publish...)
 
