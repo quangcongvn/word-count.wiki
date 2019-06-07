@@ -23,11 +23,11 @@ OR extend<br>
       It will help me improve software development skill.<br>
       Is it necessary [for develop a application here] ?
 * Price and benefit:
-Thing| Price| Benefit| x
------------- | ------------- | ------------- | -------------
-application | Time | learning better | 
-help me | Time x1 | learning better | 
-help others | Time x5 | more value [, money] | 
+Thing| Price| Benefit
+------------ | ------------- | -------------
+application | Time | learning better
+help me | Time x1 | learning better
+help others | Time x5 | more value [, money]
 # Campare
 Field | Web App| Game
 ------------ | ------------- | -------------
