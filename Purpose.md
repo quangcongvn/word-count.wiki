@@ -8,15 +8,21 @@ OR extend<br>
 4. Make a game
 # Define purpose
 ## Best way to achieve this purpose?
+* This project born for implement this idea (above), then it have 2 choices:
+    1. Make it real. (web app or game)
+    2. Stop it. (use this technique for learning)
 * Use **time** for learning vocabulary:
     * **Reading** definition.
     * **Writing** for practice.
     * [better] Listening and speaking.
 * How to learning [English vocabulary] effective?
     * [My idea](/quangconglampart/word-count/wiki/Idea)
-* This project born for implement this idea (above), then it have 2 choices:
-    1. Make it real. (web app or game)
-    2. Stop it. (use this technique for learning)
+* Utility support: web app or mobile game for help learning simple and effective.
+    * Help me only.
+    * Help others, so far become production.
+Utility *spend time* for development [part of price].
+It will help me improve software development skill.
+Is it necessary [for develop a application here] ?
 # Campare
 Field | Web App| Game
 ------------ | ------------- | -------------
