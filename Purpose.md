@@ -24,11 +24,11 @@ OR extend<br>
       Is it necessary [for develop a application here] ?
 * Price and benefit:
 
-Thing | Price | Benefit
------------- | ------------- | -------------
-application | Time x1 | learning better
-help me | Time x1 | learning better
-help others | Time x5 | more value [, money]<br>by help other learning better
+Thing | Purpose | Price | Benefit
+------------ | ------------ | ------------- | -------------
+application | | Time x1 | learning better
+. | help me | Time x1 | learning better
+. | help others | Time x5 | more value [, money]<br>by help other learning better
 
 # Campare
 Field | Web App| Game
