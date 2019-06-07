@@ -28,7 +28,7 @@ Thing | Price | Benefit
 ------------ | ------------- | -------------
 application | Time x1 | learning better
 help me | Time x1 | learning better
-help others | Time x5 | more value [, money]
+help others | Time x5 | more value [, money]<br>by help other learning better
 
 # Campare
 Field | Web App| Game
