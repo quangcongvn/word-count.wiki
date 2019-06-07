@@ -26,7 +26,7 @@ OR extend<br>
 
 Thing | Purpose | Price | Benefit | Extend | Decide | Reason
 ------------ | ------------ | ------------- | ------------- | ------------- | ------------- | -------------
-application | | | learning better | | **size enough help me**
+application | | | learning better | | **size enough help me** | make use time effective
 -> | help me | Time x1 | learning better | None | ✓ | base for this project
 -> | help others | Time x5 | more value [, money]<br>by help other learning better | mobile app business<br>(develop, publish...)| X | Should backup a team
 
