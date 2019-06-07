@@ -27,7 +27,7 @@ OR extend<br>
 Thing | Purpose | Price | Benefit | Extend | Decide | Reason
 ------------ | ------------ | ------------- | ------------- | ------------- | ------------- | -------------
 application | | | learning better
--> | help me | Time x1 | learning better | None | ✓ | base on this project
+-> | help me | Time x1 | learning better | None | ✓ | base for this project
 -> | help others | Time x5 | more value [, money]<br>by help other learning better | mobile app business<br>(develop, publish...)| X | Should backup a team
 
 # Campare
