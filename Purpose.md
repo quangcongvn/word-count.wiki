@@ -21,7 +21,7 @@ OR extend<br>
     * Help me only.
     * Help others, so far become production.
 
-Utility *spend time* for development [part of price].
+Utility **spend time** for development [part of price].
 It will help me improve software development skill.
 Is it necessary [for develop a application here] ?
 # Campare
