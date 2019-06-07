@@ -22,7 +22,7 @@ OR extend<br>
     * Utility **spend time** for development [part of price].<br>
       It will help me improve software development skill.<br>
       Is it necessary [for develop a application here] ?
-* Price and benefit:
+* Price and benefit:<br>
 Thing| Price| Benefit
 ------------ | ------------- | -------------
 application | Time | learning better
