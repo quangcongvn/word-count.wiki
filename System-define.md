@@ -13,6 +13,6 @@ This is simple web application.
     * Bootstrap 4 (enough use)
     * jQuery
 # Working
-Click on word and show define loading from server.
-Count word view.
-Recommend less view word.
+1. Click on word and show define loading from server.
+2. Count word view.
+3. Recommend less view word.
