@@ -1,1 +1,1 @@
-# This is H1 footer
+# Make it simple and effective.
