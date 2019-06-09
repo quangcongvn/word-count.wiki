@@ -8,6 +8,7 @@ This is simple web application.
     * MySQL
 # Client
 * Fat
-* HTML
-* Bootstrap 4 (enough use)
-* jQuery
+* Technique
+    * HTML
+    * Bootstrap 4 (enough use)
+    * jQuery
