@@ -4,7 +4,7 @@ This is simple web application.
     * API (main).
     * import words data from Google Dictionary history download.
 * LAMP stacks
-    * PHP7
+    * PHP7, CodeIgniter 3.1.10
     * MySQL
 # Client
 * Size: Fat
