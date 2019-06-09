@@ -1,4 +1,6 @@
-This is simple web application.
+This is simple web application.Just click on words.
+# Note
+1. Focus on 5000 common words.
 # Server
 * Size: Light
     * API (main).
