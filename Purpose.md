@@ -1,4 +1,4 @@
-## > [Idea](/quangconglampart/word-count/wiki/Idea)
+## > [Idea](/../word-count/wiki/Idea)
 # Purpose
 1. **Learning English vocabulary.**
 2. Statistics for tracking effective.
