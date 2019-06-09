@@ -11,5 +11,5 @@ Action "click to word on definition" make us learn about "word related" with mai
 # ~~Make game type Idle Click~~
 * ~~Achievement word~~
 
-Question:
-[Game or Utility?](https://github.com/quangconglampart/word-count/issues/9)
+~~Question:~~
+[~~Game or Utility?~~](https://github.com/quangconglampart/word-count/issues/9)
