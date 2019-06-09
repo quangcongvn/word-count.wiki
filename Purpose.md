@@ -5,6 +5,7 @@
 3. Adjust frequency learning for all words.
 4. Make a [web] application<br>
 ~~OR extend~~<br>
+
 ~~4. Make a game~~
 # Define purpose
 ## Best way to achieve this purpose?
