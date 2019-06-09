@@ -1,4 +1,4 @@
-This is simple web application.Just click on words.
+This is simple web application.
 # Note
 1. Focus on 5000 common words.
 # Server
@@ -15,6 +15,7 @@ This is simple web application.Just click on words.
     * Bootstrap 4 (enough use)
     * jQuery
 # Working
+Just click on words.
 1. Click on word and show define loading from server.
 2. Count word view.
 3. Recommend less view word.
