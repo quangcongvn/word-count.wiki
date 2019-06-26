@@ -13,7 +13,9 @@ This is simple web application.
 * Technique
     * HTML
     * Bootstrap 4 (enough use)
-    * jQuery
+    * JS
+        * [or] jQuery
+        * [or] Vue.js
 # Working
 Just click on words.
 1. Click on word and show define loading from server.
